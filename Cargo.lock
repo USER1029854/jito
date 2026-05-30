@@ -152,11 +152,11 @@ dependencies = [
  "bzip2",
  "chrono",
  "clap 2.33.3",
- "console",
+ "console 0.15.10",
  "crossbeam-channel",
  "ctrlc",
  "dirs-next",
- "indicatif",
+ "indicatif 0.18.4",
  "lazy_static",
  "nix",
  "reqwest",
@@ -320,11 +320,11 @@ dependencies = [
  "assert_cmd",
  "chrono",
  "clap 2.33.3",
- "console",
+ "console 0.15.10",
  "core_affinity",
  "crossbeam-channel",
  "fd-lock",
- "indicatif",
+ "indicatif 0.18.4",
  "itertools 0.12.1",
  "jsonrpc-core",
  "jsonrpc-core-client",
@@ -1852,6 +1852,18 @@ dependencies = [
 ]
 
 [[package]]
+name = "console"
+version = "0.16.3"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "d64e8af5551369d19cf50138de61f1c42074ab970f74e99be916646777f8fc87"
+dependencies = [
+ "encode_unicode",
+ "libc",
+ "unicode-width 0.2.0",
+ "windows-sys 0.61.2",
+]
+
+[[package]]
 name = "console_error_panic_hook"
 version = "0.1.7"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -2306,7 +2318,7 @@ version = "0.10.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "59c6f2989294b9a498d3ad5491a79c6deb604617378e1cdc4bfc1c1361fe2f87"
 dependencies = [
- "console",
+ "console 0.15.10",
  "shell-words",
  "tempfile",
  "zeroize",
@@ -3667,10 +3679,23 @@ version = "0.17.11"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "183b3088984b400f4cfac3620d5e076c84da5364016b4f49473de574b2586235"
 dependencies = [
- "console",
+ "console 0.15.10",
  "number_prefix",
  "portable-atomic",
  "unicode-width 0.2.0",
+ "web-time",
+]
+
+[[package]]
+name = "indicatif"
+version = "0.18.4"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "25470f23803092da7d239834776d653104d551bc4d7eacaf31e6837854b8e9eb"
+dependencies = [
+ "console 0.16.3",
+ "portable-atomic",
+ "unicode-width 0.2.0",
+ "unit-prefix",
  "web-time",
 ]
 
@@ -4933,9 +4958,9 @@ dependencies = [
 
 [[package]]
 name = "portable-atomic"
-version = "1.7.0"
+version = "1.13.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "da544ee218f0d287a911e9c99a39a8c9bc8fcad3cb8db5959940044ecfc67265"
+checksum = "c33a9471896f1c69cecef8d20cbe2f7accd12527ce60845ff44c153bb2a21b49"
 
 [[package]]
 name = "ppv-lite86"
@@ -7147,7 +7172,7 @@ dependencies = [
  "bincode",
  "bs58 0.5.1",
  "clap 2.33.3",
- "console",
+ "console 0.15.10",
  "const_format",
  "criterion-stats",
  "crossbeam-channel",
@@ -7256,10 +7281,10 @@ dependencies = [
  "base64 0.22.1",
  "chrono",
  "clap 2.33.3",
- "console",
+ "console 0.15.10",
  "ed25519-dalek",
  "humantime",
- "indicatif",
+ "indicatif 0.18.4",
  "pretty-hex",
  "semver 1.0.25",
  "serde",
@@ -7304,7 +7329,7 @@ dependencies = [
  "futures 0.3.31",
  "futures-util",
  "indexmap 2.7.1",
- "indicatif",
+ "indicatif 0.18.4",
  "log",
  "quinn",
  "rayon",
@@ -7534,7 +7559,7 @@ dependencies = [
  "crossbeam-channel",
  "futures-util",
  "indexmap 2.7.1",
- "indicatif",
+ "indicatif 0.18.4",
  "log",
  "rand 0.8.5",
  "rand_chacha 0.3.1",
@@ -8067,8 +8092,8 @@ version = "2.2.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "8fd902fbd7ec365af5f318f62fd39217611d055784059cfa398a183c66dfd268"
 dependencies = [
- "console",
- "indicatif",
+ "console 0.15.10",
+ "indicatif 0.17.11",
  "log",
  "reqwest",
 ]
@@ -9336,7 +9361,7 @@ name = "solana-remote-wallet"
 version = "2.2.0"
 dependencies = [
  "assert_matches",
- "console",
+ "console 0.15.10",
  "dialoguer",
  "hidapi",
  "log",
@@ -9502,7 +9527,7 @@ dependencies = [
  "bs58 0.5.1",
  "crossbeam-channel",
  "futures 0.3.31",
- "indicatif",
+ "indicatif 0.18.4",
  "jsonrpc-core",
  "jsonrpc-http-server",
  "log",
@@ -10677,11 +10702,11 @@ dependencies = [
  "bincode",
  "chrono",
  "clap 2.33.3",
- "console",
+ "console 0.15.10",
  "csv",
  "ctrlc",
  "indexmap 2.7.1",
- "indicatif",
+ "indicatif 0.18.4",
  "pickledb",
  "serde",
  "serde_derive",
@@ -10744,7 +10769,7 @@ dependencies = [
  "bincode",
  "futures-util",
  "indexmap 2.7.1",
- "indicatif",
+ "indicatif 0.18.4",
  "log",
  "rayon",
  "solana-client-traits",
@@ -12779,6 +12804,12 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "8ccb82d61f80a663efe1f787a51b16b5a51e3314d6ac365b08639f52387b33f3"
 
 [[package]]
+name = "unit-prefix"
+version = "0.5.2"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "81e544489bf3d8ef66c953931f56617f423cd4b5494be343d9b9d3dda037b9a3"
+
+[[package]]
 name = "universal-hash"
 version = "0.5.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -13162,6 +13193,12 @@ dependencies = [
 ]
 
 [[package]]
+name = "windows-link"
+version = "0.2.1"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "f0805222e57f7521d6a62e36fa9163bc891acd422f971defe97d64e70d0a4fe5"
+
+[[package]]
 name = "windows-result"
 version = "0.1.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -13195,6 +13232,15 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "1e38bc4d79ed67fd075bcc251a1c39b32a1776bbe92e5bef1f0bf1f8c531853b"
 dependencies = [
  "windows-targets 0.52.6",
+]
+
+[[package]]
+name = "windows-sys"
+version = "0.61.2"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "ae137229bcbd6cdf0f7b80a31df61766145077ddf49416a728b02cb3921ff3fc"
+dependencies = [
+ "windows-link",
 ]
 
 [[package]]
