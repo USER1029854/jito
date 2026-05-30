@@ -409,7 +409,7 @@ solana-cluster-type = "=2.2.0"
 solana-commitment-config = "=2.2.0"
 solana-compute-budget = { path = "compute-budget", version = "=2.2.0" }
 solana-compute-budget-instruction = { path = "compute-budget-instruction", version = "=2.2.0" }
-solana-compute-budget-interface = "=2.2.0"
+solana-compute-budget-interface = "=3.0.0"
 solana-compute-budget-program = { path = "programs/compute-budget", version = "=2.2.0" }
 solana-config-program = { path = "programs/config", version = "=2.2.0" }
 solana-connection-cache = { path = "connection-cache", version = "=2.2.0", default-features = false }
